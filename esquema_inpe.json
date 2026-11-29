@@ -1,0 +1,109 @@
+{
+    "modelo_ganador": "HistGradientBoosting",
+    "clase_positiva": "ROBO Y HURTO",
+    "clases": [
+        "DELITOS SEXUALES",
+        "ROBO Y HURTO"
+    ],
+    "features": [
+        "INGRESOS",
+        "EDAD",
+        "SITUACION_JURIDICA",
+        "GENERO",
+        "NACIONALIDAD",
+        "ESTADO_CIVIL",
+        "GRADO_DE_INSTRUCCION",
+        "OCUPACION_GENERICO",
+        "OCUPACION_ESPECIFICO"
+    ],
+    "num_features": [
+        "INGRESOS",
+        "EDAD"
+    ],
+    "cat_features": [
+        "SITUACION_JURIDICA",
+        "GENERO",
+        "NACIONALIDAD",
+        "ESTADO_CIVIL",
+        "GRADO_DE_INSTRUCCION",
+        "OCUPACION_GENERICO",
+        "OCUPACION_ESPECIFICO"
+    ],
+    "categorias_validas": {
+        "SITUACION_JURIDICA": [
+            "PROCESADO",
+            "SENTENCIADO"
+        ],
+        "GENERO": [
+            "HOMBRE",
+            "MUJER"
+        ],
+        "NACIONALIDAD": [
+            "EXTRANJERO",
+            "PERUANO"
+        ],
+        "ESTADO_CIVIL": [
+            "CASADO",
+            "CONVIVIENTE",
+            "DIVORCIADO",
+            "SEPARADO",
+            "SOLTERO",
+            "VIUDO"
+        ],
+        "GRADO_DE_INSTRUCCION": [
+            "ANALFABETO",
+            "PRIMARIA COMPLETA",
+            "PRIMARIA INCOMPLETA",
+            "SECUNDARIA COMPLETA",
+            "SECUNDARIA INCOMPLETA",
+            "TECNICO COMPLETA",
+            "TECNICO INCOMPLETA",
+            "UNIVERSITARIO COMPLETA",
+            "UNIVERSITARIO INCOMPLETA"
+        ],
+        "OCUPACION_GENERICO": [
+            "ESTUDIANTES",
+            "NO TRABAJAN",
+            "OFICIOS",
+            "PROFESIONALES",
+            "TECNICOS"
+        ],
+        "OCUPACION_ESPECIFICO": [
+            "ARTESANOS Y OPERARIOS",
+            "CIENCIAS ECONOMICAS Y ADMINISTRATIVAS",
+            "COMERCIANTES",
+            "CONDUCTORES DE VEHÍCULOS DE TRANSPORTES",
+            "DERECHO DE CIENCIAS POLITICAS",
+            "ESTUDIANTES",
+            "INGENIEROS",
+            "MEDICOS, OBSTETRIZ, ODONTOLOGOS",
+            "NO TRABAJAN",
+            "OBREROS",
+            "OTROS OFICIOS",
+            "OTROS PROFESIONALES",
+            "OTROS TÉCNICOS Y OFICINISTAS",
+            "PERSONAL DE LA FF.AA. Y FF.PP.",
+            "PROF. PARAMÉDICOS Y TEC.MEDIC.",
+            "PROFESORES",
+            "TECNICOS AGRICOLAS",
+            "TRABAJADORES AGRÍCOLAS Y GANADEROS",
+            "TRABAJADORES DE LOS SERVICIOS",
+            "TÉCNICOS EN ELECTRICIDAD Y ELECTRÓNICA",
+            "TÉCNICOS MECÁNICOS",
+            "TÉCNICOS PERITOS CONTABLES"
+        ]
+    },
+    "rangos_numericos": {
+        "INGRESOS": {
+            "min": 1.0,
+            "max": 15.0,
+            "mediana": 1.0
+        },
+        "EDAD": {
+            "min": 16.0,
+            "max": 96.0,
+            "mediana": 36.0
+        }
+    },
+    "version_sklearn": "1.9.1"
+}
